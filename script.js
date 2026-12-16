@@ -1,8 +1,7 @@
 async function fetchCountries() {
-  const apiUrl = "https:
+  const apiUrl = "https://api.restcountries.com/countries/v5";
   const apiToken = "rc_live_3523aa9238194021b06cc5b91d176edd";
-  const backupUrl =
-    "https:
+  const backupUrl ="https://raw.githubusercontent.com/apilayer/restcountries/master/src/main/resources/countriesV2.json";
   try {
     const response = await fetch(apiUrl, {
       headers: {
